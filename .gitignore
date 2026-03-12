@@ -1,0 +1,30 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Node
+node_modules/
+dist/
+
+# Audio (large generated/binary files)
+backend/audio/output/
+backend/audio/latents_cache.pkl
+# Large reference WAVs (>5MB) — keep small reference files in repo
+backend/audio/reference/Coptic.wav
+
+# IDE
+.vscode/
+.idea/
+.cursor/
+.gemini/
+.qodo/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env

@@ -1,0 +1,122 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    overflow-x: hidden;
+  }
+
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: #a07830 #0d1a2f;
+    box-sizing: border-box;
+  }
+
+  *::-webkit-scrollbar {
+    width: 6px;
+  }
+  *::-webkit-scrollbar-track {
+    background: #0d1a2f;
+  }
+  *::-webkit-scrollbar-thumb {
+    background: #a07830;
+    border-radius: 3px;
+  }
+
+  ::selection {
+    background: rgba(212, 168, 67, 0.3);
+    color: #f0c75e;
+  }
+}
+
+@layer components {
+  .glyph-card {
+    @apply relative flex items-center justify-center
+           bg-egypt-blue border border-egypt-gold-dim/30 rounded-lg
+           cursor-grab active:cursor-grabbing
+           transition-all duration-200 select-none;
+  }
+
+  .glyph-card:hover {
+    @apply border-egypt-gold/60 shadow-glow scale-105;
+  }
+
+  .glyph-card.on-board {
+    @apply bg-egypt-blue-deep border-egypt-gold/50;
+  }
+
+  .cartouche {
+    @apply relative border-2 border-egypt-gold rounded-full
+           bg-egypt-blue-deep/80 backdrop-blur-sm
+           min-h-[120px] flex items-center justify-center gap-1
+           px-8 py-4;
+    box-shadow:
+      0 0 15px rgba(212, 168, 67, 0.2),
+      inset 0 0 30px rgba(212, 168, 67, 0.05);
+  }
+
+  .cartouche::before,
+  .cartouche::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 3px;
+    height: 60%;
+    background: linear-gradient(180deg, transparent, #d4a843, transparent);
+  }
+  .cartouche::before { left: 10px; }
+  .cartouche::after { right: 10px; }
+
+  .panel {
+    @apply bg-egypt-blue/80 border border-egypt-gold-dim/20 rounded-xl
+           backdrop-blur-sm p-4;
+  }
+
+  .btn-egyptian {
+    @apply px-6 py-2.5 rounded-lg font-display font-semibold
+           text-egypt-blue-dark bg-gradient-to-r from-egypt-gold-dim via-egypt-gold to-egypt-gold-dim
+           hover:from-egypt-gold hover:via-egypt-gold-bright hover:to-egypt-gold
+           active:scale-95 transition-all duration-200
+           shadow-glow hover:shadow-glow-strong
+           disabled:opacity-50 disabled:cursor-not-allowed disabled:hover:scale-100;
+  }
+
+  .particle {
+    position: absolute;
+    width: 4px;
+    height: 4px;
+    background: #d4a843;
+    border-radius: 50%;
+    pointer-events: none;
+    animation: particle-rise 1.5s ease-out forwards;
+  }
+
+  @keyframes particle-rise {
+    0% {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+    100% {
+      opacity: 0;
+      transform: translateY(-80px) scale(0);
+    }
+  }
+
+  .drop-zone-active {
+    @apply border-egypt-gold shadow-glow-strong;
+    background: rgba(212, 168, 67, 0.05);
+  }
+
+  .category-chip {
+    @apply px-3 py-1 text-xs rounded-full border cursor-pointer
+           transition-all duration-200;
+  }
+  .category-chip.active {
+    @apply bg-egypt-gold/20 border-egypt-gold text-egypt-gold;
+  }
+  .category-chip:not(.active) {
+    @apply border-egypt-gold-dim/30 text-egypt-sand/60 hover:border-egypt-gold-dim/60;
+  }
+}

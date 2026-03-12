@@ -1,0 +1,1962 @@
+[
+  {
+    "id": "w_ankh",
+    "english": "Life",
+    "transliteration": "anx",
+    "pronunciation": "ahnkh",
+    "glyph_ids": ["S34"],
+    "category": "concepts",
+    "notes": "One of the most iconic Egyptian symbols. Worn by gods and pharaohs."
+  },
+  {
+    "id": "w_nfr",
+    "english": "Good / Beautiful",
+    "transliteration": "nfr",
+    "pronunciation": "neh-fair",
+    "glyph_ids": ["F35"],
+    "category": "concepts",
+    "notes": "As in Nefertiti (nfr.t-ii.ti) meaning 'the beautiful one has come'."
+  },
+  {
+    "id": "w_ra",
+    "english": "Sun / Ra",
+    "transliteration": "ra",
+    "pronunciation": "raa",
+    "glyph_ids": ["N5"],
+    "category": "gods",
+    "notes": "The supreme sun god, creator of all life."
+  },
+  {
+    "id": "w_ntr",
+    "english": "God / Divine",
+    "transliteration": "nTr",
+    "pronunciation": "net-chair",
+    "glyph_ids": ["R8"],
+    "category": "religion",
+    "notes": "The nTr flag was planted outside temples to mark sacred ground."
+  },
+  {
+    "id": "w_htp",
+    "english": "Peace / Offering",
+    "transliteration": "Htp",
+    "pronunciation": "hoh-tep",
+    "glyph_ids": ["R4"],
+    "category": "religion",
+    "notes": "As in Imhotep (ii-m-Htp) 'he who comes in peace'."
+  },
+  {
+    "id": "w_maat",
+    "english": "Truth / Cosmic Order",
+    "transliteration": "mAat",
+    "pronunciation": "mah-aht",
+    "glyph_ids": ["Aa11", "H6"],
+    "category": "concepts",
+    "notes": "The goddess Maat weighed hearts against her feather in the afterlife."
+  },
+  {
+    "id": "w_djed",
+    "english": "Stability / Endurance",
+    "transliteration": "Dd",
+    "pronunciation": "jed",
+    "glyph_ids": ["R11"],
+    "category": "concepts",
+    "notes": "The djed pillar represents the backbone of Osiris."
+  },
+  {
+    "id": "w_was",
+    "english": "Power / Dominion",
+    "transliteration": "wAs",
+    "pronunciation": "wahs",
+    "glyph_ids": ["S42"],
+    "category": "concepts",
+    "notes": "The was scepter was carried by gods as a symbol of divine authority."
+  },
+  {
+    "id": "w_xpr",
+    "english": "Become / Transform",
+    "transliteration": "xpr",
+    "pronunciation": "kheh-pair",
+    "glyph_ids": ["L1"],
+    "category": "concepts",
+    "notes": "The scarab beetle rolling the sun across the sky — symbol of rebirth."
+  },
+  {
+    "id": "w_nb",
+    "english": "Lord / All / Every",
+    "transliteration": "nb",
+    "pronunciation": "neb",
+    "glyph_ids": ["V30"],
+    "category": "titles",
+    "notes": "Used in royal titles like nb-tA.wy 'Lord of the Two Lands'."
+  },
+  {
+    "id": "w_pr",
+    "english": "House / Estate",
+    "transliteration": "pr",
+    "pronunciation": "pair",
+    "glyph_ids": ["O1"],
+    "category": "places",
+    "notes": "As in pr-aA 'great house' — origin of the word 'Pharaoh'."
+  },
+  {
+    "id": "w_ka",
+    "english": "Spirit / Life Force",
+    "transliteration": "kA",
+    "pronunciation": "kah",
+    "glyph_ids": ["D28"],
+    "category": "religion",
+    "notes": "The ka was the spiritual double born with every person."
+  },
+  {
+    "id": "w_ba",
+    "english": "Soul",
+    "transliteration": "bA",
+    "pronunciation": "bah",
+    "glyph_ids": ["G29"],
+    "category": "religion",
+    "notes": "Depicted as a bird with a human head, the ba could travel between worlds."
+  },
+  {
+    "id": "w_ta",
+    "english": "Land / Earth",
+    "transliteration": "tA",
+    "pronunciation": "tah",
+    "glyph_ids": ["N16"],
+    "category": "nature",
+    "notes": "Egypt was called tA-mri 'beloved land' or kmt 'black land'."
+  },
+  {
+    "id": "w_mr",
+    "english": "Love / Want / Pyramid",
+    "transliteration": "mr",
+    "pronunciation": "mair",
+    "glyph_ids": ["U6"],
+    "category": "concepts",
+    "notes": "The word for pyramid (mr) uses the same root as love."
+  },
+  {
+    "id": "w_ir",
+    "english": "Eye / To Make",
+    "transliteration": "ir",
+    "pronunciation": "eer",
+    "glyph_ids": ["D4"],
+    "category": "body",
+    "notes": "The Eye of Horus (wDAt) was a powerful protective amulet."
+  },
+  {
+    "id": "w_wdjat",
+    "english": "Eye of Horus / Protection",
+    "transliteration": "wDAt",
+    "pronunciation": "oo-jaht",
+    "glyph_ids": ["D10"],
+    "category": "religion",
+    "notes": "Restored by Thoth after Seth tore out Horus's eye. Symbol of healing."
+  },
+  {
+    "id": "w_sDm",
+    "english": "Hear / Listen / Obey",
+    "transliteration": "sDm",
+    "pronunciation": "seh-jem",
+    "glyph_ids": ["F21"],
+    "category": "actions",
+    "notes": "sDm is the classic example verb in Egyptian grammar textbooks."
+  },
+  {
+    "id": "w_di",
+    "english": "Give",
+    "transliteration": "di",
+    "pronunciation": "dee",
+    "glyph_ids": ["X8"],
+    "category": "actions",
+    "notes": "Commonly appears in offering formulas: Htp-di-nsw 'an offering the king gives'."
+  },
+  {
+    "id": "w_wsr",
+    "english": "Powerful / Mighty",
+    "transliteration": "wsr",
+    "pronunciation": "weh-sair",
+    "glyph_ids": ["F12"],
+    "category": "concepts",
+    "notes": "Root of Osiris (wsir) — the god of the dead and resurrection."
+  },
+  {
+    "id": "w_sbA",
+    "english": "Star / Gate / Teach",
+    "transliteration": "sbA",
+    "pronunciation": "seh-bah",
+    "glyph_ids": ["N14"],
+    "category": "nature",
+    "notes": "Stars were believed to be the souls of the dead decorating the sky."
+  },
+  {
+    "id": "w_rnp",
+    "english": "Year / Be Young",
+    "transliteration": "rnp",
+    "pronunciation": "ren-ep",
+    "glyph_ids": ["M4"],
+    "category": "time",
+    "notes": "The palm branch was used to count years in royal records."
+  },
+  {
+    "id": "w_mDAt",
+    "english": "Book / Scroll",
+    "transliteration": "mDAt",
+    "pronunciation": "meh-jaht",
+    "glyph_ids": ["Y1"],
+    "category": "writing",
+    "notes": "Papyrus scrolls were the primary writing medium of ancient Egypt."
+  },
+  {
+    "id": "w_wAt",
+    "english": "Road / Path",
+    "transliteration": "wAt",
+    "pronunciation": "waht",
+    "glyph_ids": ["N31"],
+    "category": "places",
+    "notes": "Also used metaphorically for a 'way' or method."
+  },
+  {
+    "id": "w_ib",
+    "english": "Heart",
+    "transliteration": "ib",
+    "pronunciation": "eeb",
+    "glyph_ids": ["F34"],
+    "category": "body",
+    "notes": "The heart was the seat of intelligence — weighed against Maat's feather."
+  },
+  {
+    "id": "w_wAD",
+    "english": "Green / Flourish / Papyrus",
+    "transliteration": "wAD",
+    "pronunciation": "wahj",
+    "glyph_ids": ["M13"],
+    "category": "nature",
+    "notes": "Wadjet, the cobra goddess, derives from this word for 'green one'."
+  },
+  {
+    "id": "w_seneb",
+    "english": "Health / Be Healthy",
+    "transliteration": "snb",
+    "pronunciation": "seh-neb",
+    "glyph_ids": ["S29", "N35", "D58"],
+    "category": "concepts",
+    "notes": "Part of the classic anx-wDA-snb blessing formula."
+  },
+
+  {
+    "id": "w_horus",
+    "english": "Horus (falcon god)",
+    "transliteration": "Hr",
+    "pronunciation": "hor",
+    "glyph_ids": ["G5"],
+    "category": "gods",
+    "notes": "The falcon-headed sky god, protector of the pharaoh."
+  },
+  {
+    "id": "w_isis",
+    "english": "Isis (throne goddess)",
+    "transliteration": "Ast",
+    "pronunciation": "ah-set",
+    "glyph_ids": ["C11"],
+    "category": "gods",
+    "notes": "Goddess of magic, motherhood. Her name means 'throne'."
+  },
+  {
+    "id": "w_anubis",
+    "english": "Anubis (jackal god)",
+    "transliteration": "inpw",
+    "pronunciation": "een-poo",
+    "glyph_ids": ["C6"],
+    "category": "gods",
+    "notes": "Guide of the dead, inventor of mummification."
+  },
+  {
+    "id": "w_thoth",
+    "english": "Thoth (ibis god)",
+    "transliteration": "DHwty",
+    "pronunciation": "jeh-hoo-tee",
+    "glyph_ids": ["C3"],
+    "category": "gods",
+    "notes": "God of wisdom, writing, and the moon. Inventor of hieroglyphs."
+  },
+  {
+    "id": "w_amun",
+    "english": "Amun (hidden one)",
+    "transliteration": "imn",
+    "pronunciation": "ah-moon",
+    "glyph_ids": ["C2"],
+    "category": "gods",
+    "notes": "King of the gods during the New Kingdom. His name means 'hidden'."
+  },
+  {
+    "id": "w_hathor",
+    "english": "Hathor (house of Horus)",
+    "transliteration": "Hwt-Hr",
+    "pronunciation": "hoot hor",
+    "glyph_ids": ["C10"],
+    "category": "gods",
+    "notes": "Goddess of love, music, dance, and joy."
+  },
+  {
+    "id": "w_seth",
+    "english": "Seth (god of chaos)",
+    "transliteration": "stx",
+    "pronunciation": "seh-tekh",
+    "glyph_ids": ["C7"],
+    "category": "gods",
+    "notes": "God of storms, desert, and disorder. Murdered his brother Osiris."
+  },
+  {
+    "id": "w_khnum",
+    "english": "Khnum (ram god)",
+    "transliteration": "xnm",
+    "pronunciation": "kheh-nem",
+    "glyph_ids": ["C4"],
+    "category": "gods",
+    "notes": "Potter god who shaped humans on his wheel from Nile clay."
+  },
+  {
+    "id": "w_amun_ra",
+    "english": "Amun-Ra (king of gods)",
+    "transliteration": "imn-ra",
+    "pronunciation": "ah-moon raa",
+    "glyph_ids": ["C2", "N5"],
+    "category": "gods",
+    "notes": "Merged form of Amun and Ra — supreme deity of the New Kingdom."
+  },
+
+  {
+    "id": "w_nfrt_iti",
+    "english": "Nefertiti (the beautiful one has come)",
+    "transliteration": "nfr.t-ii.ti",
+    "pronunciation": "nef-air-et ee-tee",
+    "glyph_ids": ["F35", "X1", "M17", "M17", "X1", "B1"],
+    "category": "names",
+    "notes": "Queen Nefertiti, wife of Akhenaten. One of Egypt's most famous queens."
+  },
+  {
+    "id": "w_imhotep",
+    "english": "Imhotep (he who comes in peace)",
+    "transliteration": "ii-m-Htp",
+    "pronunciation": "ee em hoh-tep",
+    "glyph_ids": ["M17", "G17", "R4"],
+    "category": "names",
+    "notes": "Architect of the first pyramid. Later deified as god of medicine."
+  },
+  {
+    "id": "w_tut_ankh_amun",
+    "english": "Tutankhamun (living image of Amun)",
+    "transliteration": "twt-anx-imn",
+    "pronunciation": "toot ahnkh ah-moon",
+    "glyph_ids": ["X1", "G43", "X1", "S34", "C2"],
+    "category": "names",
+    "notes": "The boy king whose intact tomb was discovered in 1922 by Howard Carter."
+  },
+  {
+    "id": "w_kleopatra",
+    "english": "Cleopatra (glory of the father)",
+    "transliteration": "qlwpAdrA",
+    "pronunciation": "kleh-oh-pah-drah",
+    "glyph_ids": ["N29", "V31", "G43", "Q3", "D36", "I10", "D21", "D36"],
+    "category": "names",
+    "notes": "Spelled phonetically in Egyptian — this cartouche helped Champollion crack the hieroglyphic code in 1822."
+  },
+  {
+    "id": "w_ramesses",
+    "english": "Ramesses (Ra bore him)",
+    "transliteration": "ra-ms-sw",
+    "pronunciation": "raa mess soo",
+    "glyph_ids": ["N5", "F31", "M23"],
+    "category": "names",
+    "notes": "Ramesses II 'the Great' reigned 66 years and built Abu Simbel."
+  },
+
+  {
+    "id": "w_htp_di_nsw",
+    "english": "An offering which the king gives",
+    "transliteration": "Htp-di-nsw",
+    "pronunciation": "hoh-tep dee neh-soo",
+    "glyph_ids": ["R4", "X8", "M23", "N35", "G43"],
+    "category": "pyramid_texts",
+    "notes": "Found on virtually every tomb and funerary stela in Egypt. The most common formula in all Egyptian writing — appeals to the king to provide offerings for the deceased in the afterlife."
+  },
+  {
+    "id": "w_ankh_wedja_seneb",
+    "english": "Life, Prosperity, Health!",
+    "transliteration": "anx-wDA-snb",
+    "pronunciation": "ahnkh oo-jah seh-neb",
+    "glyph_ids": ["S34", "M13", "S29", "N35", "D58"],
+    "category": "pyramid_texts",
+    "notes": "Written after every pharaoh's name on monuments. The ancient Egyptian equivalent of 'long live the king' — carved on every royal inscription."
+  },
+  {
+    "id": "w_ankh_djed_was",
+    "english": "Life, Stability, Power",
+    "transliteration": "anx-Dd-wAs",
+    "pronunciation": "ahnkh jed wahs",
+    "glyph_ids": ["S34", "R11", "S42"],
+    "category": "pyramid_texts",
+    "notes": "The three great divine gifts — carved together on temple walls across Egypt. These three symbols appear as a group on almost every temple doorway."
+  },
+  {
+    "id": "w_di_ankh_djed_was",
+    "english": "Given life, stability, and power",
+    "transliteration": "di-anx-Dd-wAs",
+    "pronunciation": "dee ahnkh jed wahs",
+    "glyph_ids": ["X8", "S34", "R11", "S42"],
+    "category": "pyramid_texts",
+    "notes": "Royal blessing formula carved after pharaoh's cartouche. Found on every temple wall and royal monument."
+  },
+  {
+    "id": "w_di_ankh_wda_snb",
+    "english": "Given life, prosperity, and health",
+    "transliteration": "di-anx-wDA-snb",
+    "pronunciation": "dee ahnkh oo-jah seh-neb",
+    "glyph_ids": ["X8", "S34", "M13", "S29", "N35", "D58"],
+    "category": "pyramid_texts",
+    "notes": "Variant blessing formula. Follows every mention of the pharaoh's name in official texts."
+  },
+  {
+    "id": "w_nb_tawy",
+    "english": "Lord of the Two Lands",
+    "transliteration": "nb-tA.wy",
+    "pronunciation": "neb tah-wee",
+    "glyph_ids": ["V30", "N16", "N16"],
+    "category": "pyramid_texts",
+    "notes": "One of the five great royal titles — refers to Upper and Lower Egypt united under one pharaoh. Found on every royal cartouche."
+  },
+  {
+    "id": "w_sa_ra",
+    "english": "Son of Ra",
+    "transliteration": "sA-ra",
+    "pronunciation": "sah raa",
+    "glyph_ids": ["G39", "N5"],
+    "category": "pyramid_texts",
+    "notes": "Royal title carved before the pharaoh's birth name. Claims divine descent from the sun god."
+  },
+  {
+    "id": "w_ntr_nfr",
+    "english": "The Good God",
+    "transliteration": "nTr-nfr",
+    "pronunciation": "net-chair neh-fair",
+    "glyph_ids": ["R8", "F35"],
+    "category": "pyramid_texts",
+    "notes": "Standard pharaoh title on all royal monuments — 'the perfect god'. Distinguished living pharaoh from 'great god' (nTr aA) used for deities."
+  },
+  {
+    "id": "w_ntr_nfr_nb_ta",
+    "english": "The Good God, Lord of the Land",
+    "transliteration": "nTr-nfr-nb-tA",
+    "pronunciation": "net-chair neh-fair neb tah",
+    "glyph_ids": ["R8", "F35", "V30", "N16"],
+    "category": "pyramid_texts",
+    "notes": "Full royal epithet found on temple walls at Karnak, Luxor, and Abu Simbel."
+  },
+  {
+    "id": "w_pr_aA",
+    "english": "Great House — Pharaoh",
+    "transliteration": "pr-aA",
+    "pronunciation": "pair ah",
+    "glyph_ids": ["O1", "O29"],
+    "category": "pyramid_texts",
+    "notes": "Originally meant 'palace' — became the word 'Pharaoh' via Hebrew and Greek. Used from the New Kingdom onward."
+  },
+  {
+    "id": "w_nb_pt",
+    "english": "Lord of Heaven",
+    "transliteration": "nb-pt",
+    "pronunciation": "neb pet",
+    "glyph_ids": ["V30", "N1"],
+    "category": "pyramid_texts",
+    "notes": "Title of sky gods Horus and Ra. Carved above temple doorways."
+  },
+  {
+    "id": "w_nb_ankh_djed_was",
+    "english": "Lord of life, stability, and power",
+    "transliteration": "nb-anx-Dd-wAs",
+    "pronunciation": "neb ahnkh jed wahs",
+    "glyph_ids": ["V30", "S34", "R11", "S42"],
+    "category": "pyramid_texts",
+    "notes": "Extended divine epithet found on temple walls — describes the pharaoh's divine authority."
+  },
+
+  {
+    "id": "w_htp_di_nsw_wsir",
+    "english": "An offering which the king gives to Osiris",
+    "transliteration": "Htp-di-nsw-wsir",
+    "pronunciation": "hoh-tep dee neh-soo weh-sair",
+    "glyph_ids": ["R4", "X8", "M23", "N35", "G43", "F12"],
+    "category": "tomb_inscriptions",
+    "notes": "The most common tomb inscription in Egypt. Asks the king to petition Osiris to provide food, drink, and offerings for the dead."
+  },
+  {
+    "id": "w_prt_xrw",
+    "english": "Voice offering — invocation of offerings",
+    "transliteration": "prt-xrw",
+    "pronunciation": "pair-et kheh-roo",
+    "glyph_ids": ["O1", "X1", "P8"],
+    "category": "tomb_inscriptions",
+    "notes": "Literally 'going forth of the voice'. A priest speaks the offering formula aloud to magically provide food for the dead. Found on thousands of tomb stelae."
+  },
+  {
+    "id": "w_imAx_xr_wsir",
+    "english": "Revered before Osiris",
+    "transliteration": "imAx-xr-wsir",
+    "pronunciation": "ee-mahkh kher weh-sair",
+    "glyph_ids": ["Aa13", "Aa1", "F12"],
+    "category": "tomb_inscriptions",
+    "notes": "Honorific title for the blessed dead. Found on tomb walls meaning the deceased has been accepted into the afterlife by Osiris."
+  },
+  {
+    "id": "w_di_f_prt_xrw",
+    "english": "That he may give a voice offering",
+    "transliteration": "di-f-prt-xrw",
+    "pronunciation": "dee ef pair-et kheh-roo",
+    "glyph_ids": ["X8", "I9", "O1", "X1", "P8"],
+    "category": "tomb_inscriptions",
+    "notes": "Continuation of the offering formula — the actual request that the god provide sustenance for the deceased's spirit."
+  },
+  {
+    "id": "w_t_Hnqt",
+    "english": "Bread and beer",
+    "transliteration": "t-Hnqt",
+    "pronunciation": "et hen-qet",
+    "glyph_ids": ["X1", "V28", "N35", "N29", "X1"],
+    "category": "tomb_inscriptions",
+    "notes": "The essential offering pair listed on every tomb. Bread and beer were the staples of Egyptian life and afterlife provisions."
+  },
+  {
+    "id": "w_kA_n_Ax",
+    "english": "For the spirit of the blessed dead",
+    "transliteration": "kA-n-Ax",
+    "pronunciation": "kah en ahkh",
+    "glyph_ids": ["D28", "N35", "G25"],
+    "category": "tomb_inscriptions",
+    "notes": "Dedicatory formula on offering tables. The 'akh' was the transfigured spirit that lived eternally."
+  },
+  {
+    "id": "w_ir_n_f",
+    "english": "Made by him / his creation",
+    "transliteration": "ir-n-f",
+    "pronunciation": "eer en ef",
+    "glyph_ids": ["D4", "N35", "I9"],
+    "category": "tomb_inscriptions",
+    "notes": "Craftsman's signature found on statues and monuments — 'made by him' followed by the artist's name."
+  },
+  {
+    "id": "w_mAa_xrw",
+    "english": "True of voice — justified",
+    "transliteration": "mAa-xrw",
+    "pronunciation": "mah-ah kheh-roo",
+    "glyph_ids": ["Aa11", "P8"],
+    "category": "tomb_inscriptions",
+    "notes": "Title given to the deceased who passed the Weighing of the Heart. Means their testimony before Osiris was truthful. Written after every dead person's name."
+  },
+
+  {
+    "id": "w_dwA_nTr",
+    "english": "Praise God / Morning worship",
+    "transliteration": "dwA-nTr",
+    "pronunciation": "doo-ah net-chair",
+    "glyph_ids": ["A28", "R8"],
+    "category": "temple_inscriptions",
+    "notes": "Temple ritual inscription — the daily morning worship when priests praised the gods at dawn. Found on temple walls at Karnak."
+  },
+  {
+    "id": "w_dwA_ra_m_htp",
+    "english": "Praise Ra in peace",
+    "transliteration": "dwA-ra-m-Htp",
+    "pronunciation": "doo-ah raa em hoh-tep",
+    "glyph_ids": ["A28", "N5", "G17", "R4"],
+    "category": "temple_inscriptions",
+    "notes": "Evening hymn to the setting sun. Found in the tomb of Ramesses VI and the Book of the Dead."
+  },
+  {
+    "id": "w_ir_maat_n_nb",
+    "english": "Do truth for the lord",
+    "transliteration": "ir-mAat-n-nb",
+    "pronunciation": "eer mah-aht en neb",
+    "glyph_ids": ["D4", "Aa11", "H6", "N35", "V30"],
+    "category": "temple_inscriptions",
+    "notes": "Moral commandment from the Wisdom Literature. Inscribed on temple walls as instruction to act with justice."
+  },
+  {
+    "id": "w_nfr_hr_n_nb",
+    "english": "Beautiful of face for the lord",
+    "transliteration": "nfr-Hr-n-nb",
+    "pronunciation": "neh-fair hor en neb",
+    "glyph_ids": ["F35", "D2", "N35", "V30"],
+    "category": "temple_inscriptions",
+    "notes": "Royal epithet found on statues and temple reliefs — describes the divine beauty of the pharaoh."
+  },
+  {
+    "id": "w_sDm_nTr_n_kA",
+    "english": "The god hears the spirit",
+    "transliteration": "sDm-nTr-n-kA",
+    "pronunciation": "seh-jem net-chair en kah",
+    "glyph_ids": ["F21", "R8", "N35", "D28"],
+    "category": "temple_inscriptions",
+    "notes": "Prayer formula found on votive stelae — the worshipper's plea that the god will hear their spirit."
+  },
+  {
+    "id": "w_wsr_kA_n_ra",
+    "english": "Powerful is the spirit of Ra",
+    "transliteration": "wsr-kA-n-ra",
+    "pronunciation": "weh-sair kah en raa",
+    "glyph_ids": ["F12", "D28", "N35", "N5"],
+    "category": "temple_inscriptions",
+    "notes": "Hymn of praise to Ra found in the solar temples at Heliopolis and Abu Ghurob."
+  },
+  {
+    "id": "w_di_htp_n_ka",
+    "english": "Give peace to the spirit",
+    "transliteration": "di-Htp-n-kA",
+    "pronunciation": "dee hoh-tep en kah",
+    "glyph_ids": ["X8", "R4", "N35", "D28"],
+    "category": "temple_inscriptions",
+    "notes": "Offering prayer — a request for spiritual peace for the deceased. Found on offering tables and tomb walls."
+  },
+  {
+    "id": "w_ir_nfr_m_ta",
+    "english": "Make beauty in the land",
+    "transliteration": "ir-nfr-m-tA",
+    "pronunciation": "eer neh-fair em tah",
+    "glyph_ids": ["D4", "F35", "G17", "N16"],
+    "category": "temple_inscriptions",
+    "notes": "Poetic inscription from temple walls — a command to create beauty and order throughout Egypt."
+  },
+  {
+    "id": "w_ankh_ntr_nfr",
+    "english": "Long live the good god!",
+    "transliteration": "anx-nTr-nfr",
+    "pronunciation": "ahnkh net-chair neh-fair",
+    "glyph_ids": ["S34", "R8", "F35"],
+    "category": "temple_inscriptions",
+    "notes": "Acclamation carved on temple walls and palace gates — a cheer for the living pharaoh."
+  },
+  {
+    "id": "w_Hm_nTr",
+    "english": "Servant of God — High Priest",
+    "transliteration": "Hm-nTr",
+    "pronunciation": "hem net-chair",
+    "glyph_ids": ["V28", "G17", "R8"],
+    "category": "temple_inscriptions",
+    "notes": "The primary priestly title. The High Priest of Amun at Karnak held this title and was one of the most powerful people in Egypt."
+  },
+
+  {
+    "id": "w_iw_xpr_m_nTr",
+    "english": "I have become a god",
+    "transliteration": "iw-xpr-m-nTr",
+    "pronunciation": "ee-oo kheh-pair em net-chair",
+    "glyph_ids": ["M17", "G43", "L1", "G17", "R8"],
+    "category": "book_of_dead",
+    "notes": "Spell 130 of the Book of the Dead. The deceased declares their transformation into a divine being in the afterlife."
+  },
+  {
+    "id": "w_n_ir_n_i_isft",
+    "english": "I have not done wrong",
+    "transliteration": "n-ir-n-i-isft",
+    "pronunciation": "en eer en ee ees-ef-et",
+    "glyph_ids": ["N35", "D4", "N35", "M17", "M17"],
+    "category": "book_of_dead",
+    "notes": "From the Negative Confession (Spell 125). The deceased denies 42 sins before the tribunal of Osiris during the Weighing of the Heart."
+  },
+  {
+    "id": "w_i_wsir_nTr_aA",
+    "english": "O Osiris, great god!",
+    "transliteration": "i-wsir-nTr-aA",
+    "pronunciation": "ee weh-sair net-chair ah",
+    "glyph_ids": ["M17", "F12", "R8", "O29"],
+    "category": "book_of_dead",
+    "notes": "Opening invocation from the Book of the Dead. The deceased addresses Osiris, ruler of the underworld, at the Hall of Judgement."
+  },
+  {
+    "id": "w_pr_m_hrw",
+    "english": "Coming forth by day",
+    "transliteration": "pr-m-hrw",
+    "pronunciation": "pair em heh-roo",
+    "glyph_ids": ["O1", "G17", "N5"],
+    "category": "book_of_dead",
+    "notes": "The actual Egyptian title of the Book of the Dead. It means the deceased's spirit can leave the tomb and walk in sunlight."
+  },
+  {
+    "id": "w_wnn_i_m_nTr",
+    "english": "I shall exist as a god",
+    "transliteration": "wnn-i-m-nTr",
+    "pronunciation": "wen-en ee em net-chair",
+    "glyph_ids": ["G43", "N35", "N35", "M17", "G17", "R8"],
+    "category": "book_of_dead",
+    "notes": "Declaration of eternal divinity from the Coffin Texts. The deceased claims immortal status in the Field of Reeds."
+  },
+  {
+    "id": "w_ink_wsir",
+    "english": "I am Osiris",
+    "transliteration": "ink-wsir",
+    "pronunciation": "eenk weh-sair",
+    "glyph_ids": ["M17", "N35", "V31", "F12"],
+    "category": "book_of_dead",
+    "notes": "The deceased identifies with Osiris to gain resurrection. From the Pyramid Texts — the oldest religious writing in human history."
+  },
+  {
+    "id": "w_ib_i_n_i",
+    "english": "My heart belongs to me",
+    "transliteration": "ib-i-n-i",
+    "pronunciation": "eeb ee en ee",
+    "glyph_ids": ["F34", "M17", "N35", "M17"],
+    "category": "book_of_dead",
+    "notes": "Spell 30B — the heart scarab spell. Pleads with the heart not to testify against the deceased during the Weighing of the Heart."
+  },
+  {
+    "id": "w_hA_wsir_NN_mAa_xrw",
+    "english": "O Osiris [name], justified!",
+    "transliteration": "hA-wsir-mAa-xrw",
+    "pronunciation": "hah weh-sair mah-ah kheh-roo",
+    "glyph_ids": ["O4", "F12", "Aa11", "P8"],
+    "category": "book_of_dead",
+    "notes": "Standard opening of spells in the Book of the Dead. The deceased is called 'Osiris [their name], true of voice' — declared innocent."
+  },
+
+  {
+    "id": "w_nsw_bity",
+    "english": "King of Upper and Lower Egypt",
+    "transliteration": "nsw-bity",
+    "pronunciation": "neh-soo bee-tee",
+    "glyph_ids": ["M23", "S1", "S3"],
+    "category": "royal_titles",
+    "notes": "The most important of the five royal titles. Literally 'He of the Sedge and Bee'. Found on every royal monument — precedes the pharaoh's throne name."
+  },
+  {
+    "id": "w_nb_maat_ra",
+    "english": "Lord of Truth is Ra",
+    "transliteration": "nb-mAat-ra",
+    "pronunciation": "neb mah-aht raa",
+    "glyph_ids": ["V30", "Aa11", "H6", "N5"],
+    "category": "royal_titles",
+    "notes": "Throne name of Amenhotep III — one of Egypt's greatest builders. His mortuary temple at Thebes was the largest ever built."
+  },
+  {
+    "id": "w_wsr_maat_ra",
+    "english": "Powerful is the truth of Ra",
+    "transliteration": "wsr-mAat-ra",
+    "pronunciation": "weh-sair mah-aht raa",
+    "glyph_ids": ["F12", "Aa11", "H6", "N5"],
+    "category": "royal_titles",
+    "notes": "Throne name of Ramesses II the Great. Carved at Abu Simbel, Karnak, Luxor, and the Ramesseum."
+  },
+  {
+    "id": "w_mn_xpr_ra",
+    "english": "Established is the form of Ra",
+    "transliteration": "mn-xpr-ra",
+    "pronunciation": "men kheh-pair raa",
+    "glyph_ids": ["Y5", "L1", "N5"],
+    "category": "royal_titles",
+    "notes": "Throne name of Thutmose III — the 'Napoleon of Egypt' who conquered from Syria to Nubia. Found on monuments across the ancient Near East."
+  },
+  {
+    "id": "w_nb_xprw_ra",
+    "english": "Lord of manifestations is Ra",
+    "transliteration": "nb-xprw-ra",
+    "pronunciation": "neb kheh-pair-oo raa",
+    "glyph_ids": ["V30", "L1", "G43", "N5"],
+    "category": "royal_titles",
+    "notes": "Throne name of Tutankhamun. Found on the golden death mask — the most famous artifact in Egyptian archaeology."
+  },
+  {
+    "id": "w_di_ankh_mi_ra_dt",
+    "english": "Given life like Ra, forever",
+    "transliteration": "di-anx-mi-ra-Dt",
+    "pronunciation": "dee ahnkh mee raa jet",
+    "glyph_ids": ["X8", "S34", "G17", "N5", "I10"],
+    "category": "royal_titles",
+    "notes": "Closing formula on royal inscriptions — wishes the pharaoh eternal life like the sun god. Found after every royal cartouche."
+  },
+  {
+    "id": "w_kA_nxt",
+    "english": "Strong Bull",
+    "transliteration": "kA-nxt",
+    "pronunciation": "kah nekht",
+    "glyph_ids": ["D28", "E1"],
+    "category": "royal_titles",
+    "notes": "Opening of the Horus name — the first of five royal titles. Every pharaoh from the Old Kingdom onward used this epithet."
+  },
+  {
+    "id": "w_mr_n_imn",
+    "english": "Beloved of Amun",
+    "transliteration": "mr-n-imn",
+    "pronunciation": "mair en ah-moon",
+    "glyph_ids": ["U6", "N35", "C2"],
+    "category": "royal_titles",
+    "notes": "Common royal epithet claiming the pharaoh is Amun's chosen one. Found on nearly every New Kingdom monument at Karnak."
+  },
+  {
+    "id": "w_mr_n_ra",
+    "english": "Beloved of Ra",
+    "transliteration": "mr-n-ra",
+    "pronunciation": "mair en raa",
+    "glyph_ids": ["U6", "N35", "N5"],
+    "category": "royal_titles",
+    "notes": "Royal epithet — often follows the pharaoh's cartouche on obelisks and temple walls."
+  },
+
+  {
+    "id": "w_stp_n_ra",
+    "english": "Chosen of Ra",
+    "transliteration": "stp-n-ra",
+    "pronunciation": "seh-tep en raa",
+    "glyph_ids": ["Q1", "X1", "Q3", "N35", "N5"],
+    "category": "royal_titles",
+    "notes": "Part of Ramesses II's full titulary. Indicates divine selection by the sun god to rule Egypt."
+  },
+  {
+    "id": "w_ra_ms_sw_mr_imn",
+    "english": "Ramesses, beloved of Amun",
+    "transliteration": "ra-ms-sw-mr-imn",
+    "pronunciation": "raa mess soo mair ah-moon",
+    "glyph_ids": ["N5", "F31", "M23", "U6", "C2"],
+    "category": "royal_titles",
+    "notes": "Full birth name of Ramesses II as carved at Abu Simbel. The most repeated royal name in all of Egypt."
+  },
+
+  {
+    "id": "w_iw_i_rx_rn_k",
+    "english": "I know your name",
+    "transliteration": "iw-i-rx-rn-k",
+    "pronunciation": "ee-oo ee rekh ren ek",
+    "glyph_ids": ["M17", "G43", "M17", "D21", "G17"],
+    "category": "pyramid_spells",
+    "notes": "Pyramid Text utterance. Knowing a god's secret name gave you power over them — one of the most important magical concepts in Egypt."
+  },
+  {
+    "id": "w_dd_mdw_in_wsir",
+    "english": "Words spoken by Osiris",
+    "transliteration": "Dd-mdw-in-wsir",
+    "pronunciation": "jed meh-doo een weh-sair",
+    "glyph_ids": ["R11", "S43", "G43", "K1", "N35", "F12"],
+    "category": "pyramid_spells",
+    "notes": "Introduces divine speech on temple walls. Literally 'recitation by Osiris'. Every god's speech bubble on temple reliefs begins with this formula."
+  },
+  {
+    "id": "w_Dd_mdw",
+    "english": "Words to be spoken — recitation",
+    "transliteration": "Dd-mdw",
+    "pronunciation": "jed meh-doo",
+    "glyph_ids": ["R11", "S43", "G43"],
+    "category": "pyramid_spells",
+    "notes": "Stage direction in ritual texts — tells the priest to recite what follows. Found throughout the Pyramid Texts, Coffin Texts, and Book of the Dead."
+  },
+  {
+    "id": "w_sxm_i_m_xt_nb",
+    "english": "I have power over all things",
+    "transliteration": "sxm-i-m-xt-nb",
+    "pronunciation": "seh-khem ee em khet neb",
+    "glyph_ids": ["S29", "Aa1", "G17", "M17", "G17", "M3", "V30"],
+    "category": "pyramid_spells",
+    "notes": "Pyramid Text spell — the pharaoh declares cosmic authority in the afterlife. From the oldest pyramid at Saqqara."
+  },
+
+  {
+    "id": "w_ii_m_Htp",
+    "english": "Welcome! (Come in peace)",
+    "transliteration": "ii-m-Htp",
+    "pronunciation": "ee em hoh-tep",
+    "glyph_ids": ["M17", "G17", "R4"],
+    "category": "daily_life",
+    "notes": "Common greeting — literally 'come in peace'. Same construction as the name Imhotep. Used in letters and spoken greetings."
+  },
+  {
+    "id": "w_snb_ti",
+    "english": "May you be healthy!",
+    "transliteration": "snb-ti",
+    "pronunciation": "seh-neb tee",
+    "glyph_ids": ["S29", "N35", "D58", "X1"],
+    "category": "daily_life",
+    "notes": "Common well-wish found in personal letters between family members. The ancient Egyptian 'bless you'."
+  },
+  {
+    "id": "w_ir_maat",
+    "english": "Do what is right",
+    "transliteration": "ir-mAat",
+    "pronunciation": "eer mah-aht",
+    "glyph_ids": ["D4", "Aa11", "H6"],
+    "category": "daily_life",
+    "notes": "Moral commandment from the Wisdom Literature of Ptahhotep (~2400 BC). One of the oldest ethical teachings in human history."
+  },
+  {
+    "id": "w_nfr_nfr_nfr",
+    "english": "Very very beautiful (superlative)",
+    "transliteration": "nfr-nfr-nfr",
+    "pronunciation": "neh-fair neh-fair neh-fair",
+    "glyph_ids": ["F35", "F35", "F35"],
+    "category": "daily_life",
+    "notes": "Tripling a word was the Egyptian superlative — maximum emphasis. Like saying 'the most beautiful of all'."
+  },
+  {
+    "id": "w_mr_n_ntr",
+    "english": "Beloved of the god",
+    "transliteration": "mr-n-nTr",
+    "pronunciation": "mair en net-chair",
+    "glyph_ids": ["U6", "N35", "R8"],
+    "category": "daily_life",
+    "notes": "Epithet expressing divine favour. Used by officials and pharaohs alike on their monuments."
+  },
+
+  {
+    "id": "w_nfr_hr",
+    "english": "Beautiful of face",
+    "transliteration": "nfr-Hr",
+    "pronunciation": "neh-fair hor",
+    "glyph_ids": ["F35", "D2"],
+    "category": "daily_life",
+    "notes": "Common epithet for gods and royalty. Also used to describe beautiful women in love poetry."
+  },
+  {
+    "id": "w_wn_hr",
+    "english": "Open the face — reveal",
+    "transliteration": "wn-Hr",
+    "pronunciation": "wen hor",
+    "glyph_ids": ["G43", "N35", "D2"],
+    "category": "daily_life",
+    "notes": "Used in the Opening of the Mouth ceremony — the ritual that gave a mummy the ability to speak and eat in the afterlife."
+  },
+  {
+    "id": "w_di_ankh",
+    "english": "Given life — may he live!",
+    "transliteration": "di-anx",
+    "pronunciation": "dee ahnkh",
+    "glyph_ids": ["X8", "S34"],
+    "category": "daily_life",
+    "notes": "Written after a pharaoh's name: 'may he be given life'. The most common royal blessing."
+  },
+  {
+    "id": "w_kA_n_ra",
+    "english": "The spirit of Ra",
+    "transliteration": "kA-n-ra",
+    "pronunciation": "kah en raa",
+    "glyph_ids": ["D28", "N35", "N5"],
+    "category": "temple_inscriptions",
+    "notes": "Found in solar temples — describes the divine life force emanating from the sun god."
+  },
+  {
+    "id": "w_bA_n_nTr",
+    "english": "Soul of the god",
+    "transliteration": "bA-n-nTr",
+    "pronunciation": "bah en net-chair",
+    "glyph_ids": ["G29", "N35", "R8"],
+    "category": "temple_inscriptions",
+    "notes": "Theological concept — the ba was the manifestation of divine power in the physical world."
+  },
+  {
+    "id": "w_pr_ankh",
+    "english": "House of Life — temple library",
+    "transliteration": "pr-anx",
+    "pronunciation": "pair ahnkh",
+    "glyph_ids": ["O1", "S34"],
+    "category": "places",
+    "notes": "Temple scriptorium where priests studied medicine, magic, astronomy, and theology. Every major temple had one."
+  },
+  {
+    "id": "w_mn_nfr",
+    "english": "Memphis — Enduring Beauty",
+    "transliteration": "mn-nfr",
+    "pronunciation": "men neh-fair",
+    "glyph_ids": ["Y5", "F35"],
+    "category": "places",
+    "notes": "First capital of unified Egypt. The Greek word 'Memphis' comes from this name. Near modern Cairo."
+  },
+  {
+    "id": "w_wAst",
+    "english": "Thebes — City of the Scepter",
+    "transliteration": "wAst",
+    "pronunciation": "wahs-et",
+    "glyph_ids": ["S42", "X1"],
+    "category": "places",
+    "notes": "Modern Luxor. Religious capital with the great temples of Karnak and Luxor."
+  },
+  {
+    "id": "w_iwnw",
+    "english": "Heliopolis — City of the Sun",
+    "transliteration": "iwnw",
+    "pronunciation": "ee-wen-oo",
+    "glyph_ids": ["O28", "W24"],
+    "category": "places",
+    "notes": "Center of sun worship, where the Benben stone first received Ra's light."
+  },
+  {
+    "id": "w_duat",
+    "english": "The Underworld",
+    "transliteration": "dwAt",
+    "pronunciation": "doo-aht",
+    "glyph_ids": ["N14", "N16", "X1"],
+    "category": "places",
+    "notes": "Realm of the dead ruled by Osiris. The sun traveled through it each night before being reborn at dawn."
+  },
+  {
+    "id": "w_imy_r",
+    "english": "Overseer / Director",
+    "transliteration": "imy-r",
+    "pronunciation": "ee-mee eer",
+    "glyph_ids": ["M17", "G17", "D21"],
+    "category": "titles",
+    "notes": "Administrative title — lit. 'he who is in the mouth' (giving commands). The highest bureaucratic rank."
+  },
+
+  {
+    "id": "w_sbA_n_tA",
+    "english": "Star of the land",
+    "transliteration": "sbA-n-tA",
+    "pronunciation": "seh-bah en tah",
+    "glyph_ids": ["N14", "N35", "N16"],
+    "category": "temple_inscriptions",
+    "notes": "Poetic epithet found in temple hymns — describes the pharaoh as a guiding star over Egypt."
+  },
+  {
+    "id": "w_xpr_i_m_xprw",
+    "english": "I have come into being as the one who comes into being",
+    "transliteration": "xpr-i-m-xprw",
+    "pronunciation": "kheh-pair ee em kheh-pair-oo",
+    "glyph_ids": ["L1", "M17", "G17", "L1", "G43"],
+    "category": "pyramid_spells",
+    "notes": "From the creation myth — the words of Atum, the creator god who willed himself into existence from the primordial waters. Pyramid Texts, Utterance 600."
+  },
+  {
+    "id": "w_nb_Dt",
+    "english": "Lord of eternity",
+    "transliteration": "nb-Dt",
+    "pronunciation": "neb jet",
+    "glyph_ids": ["V30", "I10"],
+    "category": "temple_inscriptions",
+    "notes": "Epithet of Osiris — lord of eternal time. Found on sarcophagi and temple walls throughout Egypt."
+  },
+  {
+    "id": "w_Htp_m_Htp",
+    "english": "Rest in peace",
+    "transliteration": "Htp-m-Htp",
+    "pronunciation": "hoh-tep em hoh-tep",
+    "glyph_ids": ["R4", "G17", "R4"],
+    "category": "tomb_inscriptions",
+    "notes": "The original 'rest in peace'. Found on thousands of tomb walls — wishes peaceful rest for the deceased in the afterlife."
+  },
+  {
+    "id": "w_ii_n_i_xr_k",
+    "english": "I have come to you",
+    "transliteration": "ii-n-i-xr-k",
+    "pronunciation": "ee en ee kher ek",
+    "glyph_ids": ["M17", "M17", "N35", "M17", "Aa1", "D21"],
+    "category": "book_of_dead",
+    "notes": "Opening of many Book of the Dead spells — the deceased approaches a god and announces their arrival in the afterlife."
+  },
+  {
+    "id": "w_wDA_ib_k",
+    "english": "May your heart be well",
+    "transliteration": "wDA-ib-k",
+    "pronunciation": "oo-jah eeb ek",
+    "glyph_ids": ["M13", "F34", "V31"],
+    "category": "daily_life",
+    "notes": "Common greeting in personal letters — 'may your heart be sound'. The heart was the seat of thought and emotion."
+  },
+  {
+    "id": "w_dw_nTr_nfr",
+    "english": "Praise the good god!",
+    "transliteration": "dwA-nTr-nfr",
+    "pronunciation": "doo-ah net-chair neh-fair",
+    "glyph_ids": ["A28", "R8", "F35"],
+    "category": "temple_inscriptions",
+    "notes": "Acclamation shouted during temple festivals when the pharaoh appeared before the people."
+  },
+
+  {
+    "id": "w_HkA",
+    "english": "Magic / Magical Power",
+    "transliteration": "HkA",
+    "pronunciation": "heh-kah",
+    "glyph_ids": ["V28", "D28"],
+    "category": "magic",
+    "notes": "Heka was the primordial force of magic itself — older than the gods. Egyptians believed magic was a fundamental force of the universe like gravity. Priests were trained magicians."
+  },
+  {
+    "id": "w_HkA_pw",
+    "english": "It is magic! — Declaration of power",
+    "transliteration": "HkA-pw",
+    "pronunciation": "heh-kah poo",
+    "glyph_ids": ["V28", "D28", "Q3", "G43"],
+    "category": "magic",
+    "notes": "Spoken to activate a spell. Pyramid Text Utterance 472 — the pharaoh declares 'I am Heka!' claiming the fundamental force of magic as his own."
+  },
+  {
+    "id": "w_ink_HkA",
+    "english": "I am Magic itself!",
+    "transliteration": "ink-HkA",
+    "pronunciation": "eenk heh-kah",
+    "glyph_ids": ["M17", "N35", "V31", "V28", "D28"],
+    "category": "magic",
+    "notes": "Pyramid Text utterance — the pharaoh identifies with Heka, the force of magic. By becoming magic itself, he gains power over all creation."
+  },
+  {
+    "id": "w_wdn",
+    "english": "Offering / To summon with offerings",
+    "transliteration": "wdn",
+    "pronunciation": "weh-den",
+    "glyph_ids": ["G43", "D46", "N35"],
+    "category": "magic",
+    "notes": "The act of presenting offerings to summon a god's presence. Offerings were not gifts — they were magical summons that compelled divine attention."
+  },
+  {
+    "id": "w_nis",
+    "english": "To summon / To call forth",
+    "transliteration": "nis",
+    "pronunciation": "nees",
+    "glyph_ids": ["N35", "M17", "S29"],
+    "category": "magic",
+    "notes": "The Egyptian word for ritual summoning — calling a god or spirit by name. Knowing a being's true name gave you power to summon them."
+  },
+  {
+    "id": "w_nis_rn",
+    "english": "Summon by name — invoke the true name",
+    "transliteration": "nis-rn",
+    "pronunciation": "nees ren",
+    "glyph_ids": ["N35", "M17", "S29", "D21", "N35"],
+    "category": "magic",
+    "notes": "The most powerful form of summoning. To speak a god's secret name was to compel their obedience. Isis tricked Ra into revealing his secret name to gain ultimate power."
+  },
+  {
+    "id": "w_sAx",
+    "english": "To make into a spirit / Transfigure",
+    "transliteration": "sAx",
+    "pronunciation": "sahkh",
+    "glyph_ids": ["S29", "G1", "G25"],
+    "category": "magic",
+    "notes": "The ritual of transforming the dead into an 'akh' — a glorified spirit with magical power. The highest form of magical transformation."
+  },
+  {
+    "id": "w_Dd_mdw_sStA",
+    "english": "Speaking secret words — forbidden spell",
+    "transliteration": "Dd-mdw-sStA",
+    "pronunciation": "jed meh-doo seh-sheh-tah",
+    "glyph_ids": ["R11", "S43", "G43", "S29", "N37"],
+    "category": "magic",
+    "notes": "Introduction to secret/forbidden spells. 'sStA' means 'hidden/secret'. These were the most powerful and dangerous spells, known only to high priests."
+  },
+  {
+    "id": "w_ir_Axt",
+    "english": "Perform the ritual of power",
+    "transliteration": "ir-Axt",
+    "pronunciation": "eer ahkh-et",
+    "glyph_ids": ["D4", "G25", "X1"],
+    "category": "magic",
+    "notes": "Command to perform a magical ritual. 'Axt' derives from the horizon where the sun is reborn — the place of ultimate transformation."
+  },
+  {
+    "id": "w_sxm_i",
+    "english": "I have power! — Declaration of authority",
+    "transliteration": "sxm-i",
+    "pronunciation": "seh-khem ee",
+    "glyph_ids": ["S29", "Aa1", "G17", "M17"],
+    "category": "magic",
+    "notes": "From Coffin Text Spell 261. 'Sekhem' means magical/divine power. Spoken to claim authority over spirits, demons, and the forces of chaos."
+  },
+
+  {
+    "id": "w_nbw",
+    "english": "Gold",
+    "transliteration": "nbw",
+    "pronunciation": "neh-boo",
+    "glyph_ids": ["S12"],
+    "category": "wealth",
+    "notes": "Gold was the 'flesh of the gods' — Ra's skin was pure gold. Egypt was the richest source of gold in the ancient world. Nubia literally means 'land of gold'."
+  },
+  {
+    "id": "w_HD",
+    "english": "Silver / White / Bright",
+    "transliteration": "HD",
+    "pronunciation": "hej",
+    "glyph_ids": ["T3"],
+    "category": "wealth",
+    "notes": "Silver was rarer than gold in ancient Egypt and initially MORE valuable. Called 'white gold'. The treasury was called 'pr-HD' (house of silver)."
+  },
+  {
+    "id": "w_pr_HD",
+    "english": "Treasury — House of Silver",
+    "transliteration": "pr-HD",
+    "pronunciation": "pair hej",
+    "glyph_ids": ["O1", "T3"],
+    "category": "wealth",
+    "notes": "The royal treasury. Silver was so valuable it was used as currency before gold. All of Egypt's wealth flowed through the pr-HD."
+  },
+  {
+    "id": "w_biA",
+    "english": "Copper / Metal / Wonder / Mine",
+    "transliteration": "biA",
+    "pronunciation": "bee-ah",
+    "glyph_ids": ["D58", "M17", "G1"],
+    "category": "wealth",
+    "notes": "Also meant 'wonder/miracle' — metal itself was considered magical. The Sinai mines were Egypt's primary source of copper and turquoise."
+  },
+  {
+    "id": "w_aAw_ib",
+    "english": "Riches / Wealth — greatness of heart",
+    "transliteration": "aAw-ib",
+    "pronunciation": "ah-aw eeb",
+    "glyph_ids": ["O29", "G43", "F34"],
+    "category": "wealth",
+    "notes": "Literally 'greatness of heart' — wealth was seen as an expansion of the spirit. The wealthy had 'great hearts'."
+  },
+  {
+    "id": "w_aSA",
+    "english": "Abundance / Many / Riches",
+    "transliteration": "aSA",
+    "pronunciation": "ah-shah",
+    "glyph_ids": ["D36", "N37", "G1"],
+    "category": "wealth",
+    "notes": "Used to describe vast wealth, numerous cattle, overflowing granaries. Pharaohs boasted of 'aSA nbw' — abundance of gold."
+  },
+  {
+    "id": "w_aSA_nbw",
+    "english": "Abundance of gold — vast riches",
+    "transliteration": "aSA-nbw",
+    "pronunciation": "ah-shah neh-boo",
+    "glyph_ids": ["D36", "N37", "G1", "S12"],
+    "category": "wealth",
+    "notes": "Phrase from the Annals of Thutmose III describing tribute from conquered lands — 'an abundance of gold, more than could be counted'."
+  },
+  {
+    "id": "w_nub_n_tA",
+    "english": "Gold of the land — Nubia",
+    "transliteration": "nbw-n-tA",
+    "pronunciation": "neh-boo en tah",
+    "glyph_ids": ["S12", "N35", "N16"],
+    "category": "wealth",
+    "notes": "Nubia's name literally means 'land of gold'. Egypt conquered it for its gold mines. The wealth of Nubia built the temples of Karnak."
+  },
+  {
+    "id": "w_Hwt_nbw",
+    "english": "Mansion of Gold — the royal goldsmith's workshop",
+    "transliteration": "Hwt-nbw",
+    "pronunciation": "hoot neh-boo",
+    "glyph_ids": ["O6", "S12"],
+    "category": "wealth",
+    "notes": "The royal workshop where gold was refined and crafted into jewelry, death masks, and temple decorations. Found at Thebes and Memphis."
+  },
+  {
+    "id": "w_Sfyt",
+    "english": "Prestige / Dignity / Authority",
+    "transliteration": "Sfyt",
+    "pronunciation": "shef-eet",
+    "glyph_ids": ["N37", "I9", "M17", "X1"],
+    "category": "wealth",
+    "notes": "Not just money — true wealth in Egypt was Sfyt (prestige/dignity). An official's worth was measured by their Sfyt, not their gold."
+  },
+  {
+    "id": "w_nfr_n_nbw",
+    "english": "Beautiful of gold — perfect in gold",
+    "transliteration": "nfr-n-nbw",
+    "pronunciation": "neh-fair en neh-boo",
+    "glyph_ids": ["F35", "N35", "S12"],
+    "category": "wealth",
+    "notes": "Epithet of Hathor, goddess of gold. Her temple at Dendera was called 'beautiful of gold'. Gold was beauty incarnate."
+  },
+
+  {
+    "id": "w_As_ir_xnt",
+    "english": "Summoning spell — invocation of the spirits",
+    "transliteration": "As-ir-xnt",
+    "pronunciation": "ahs eer khent",
+    "glyph_ids": ["G1", "S29", "D4", "Aa1", "N35", "X1"],
+    "category": "magic",
+    "notes": "To summon spirits forward. 'xnt' means 'in front of/before' — calling spirits to appear before the summoner."
+  },
+  {
+    "id": "w_rn_n_nTr",
+    "english": "The name of the god — secret name",
+    "transliteration": "rn-n-nTr",
+    "pronunciation": "ren en net-chair",
+    "glyph_ids": ["D21", "N35", "N35", "R8"],
+    "category": "magic",
+    "notes": "In Egyptian magic, knowing a god's true name gave total power over them. Isis poisoned Ra to force him to reveal his secret name — making her the most powerful magician."
+  },
+  {
+    "id": "w_wn_sbA_n_pt",
+    "english": "Open the gate of heaven!",
+    "transliteration": "wn-sbA-n-pt",
+    "pronunciation": "wen seh-bah en pet",
+    "glyph_ids": ["G43", "N35", "N14", "N35", "N1"],
+    "category": "magic",
+    "notes": "Pyramid Text spell commanding the gates of heaven to open for the pharaoh's spirit. 'sbA' means both 'star' and 'gate' — the stars ARE the gates."
+  },
+  {
+    "id": "w_wp_wAt",
+    "english": "Opener of the Ways — Wepwawet",
+    "transliteration": "wp-wAt",
+    "pronunciation": "wep waht",
+    "glyph_ids": ["F13", "N31"],
+    "category": "magic",
+    "notes": "The wolf god who 'opens the ways' between worlds. Invoked to open sealed tombs, locked doors, and pathways to the afterlife. A summoner's patron deity."
+  },
+  {
+    "id": "w_ii_xr_i",
+    "english": "Come to me! — Summoning command",
+    "transliteration": "ii-xr-i",
+    "pronunciation": "ee kher ee",
+    "glyph_ids": ["M17", "M17", "Aa1", "D21", "M17"],
+    "category": "magic",
+    "notes": "Direct summoning command found in magical papyri. The magician commands a spirit or god: 'Come to me!' Used in love spells, healing spells, and necromancy."
+  },
+  {
+    "id": "w_mk_wi_ii_kwi",
+    "english": "Behold, I have come! — Spirit's answer to summoning",
+    "transliteration": "mk-wi-ii-kwi",
+    "pronunciation": "mek wee ee koo-ee",
+    "glyph_ids": ["G17", "D28", "G43", "M17", "M17"],
+    "category": "magic",
+    "notes": "The spirit's response when successfully summoned. From the Coffin Texts — the dead announce their arrival. If you hear this, your spell worked."
+  },
+  {
+    "id": "w_di_n_i_nbw",
+    "english": "Give me gold! — Offering demand",
+    "transliteration": "di-n-i-nbw",
+    "pronunciation": "dee en ee neh-boo",
+    "glyph_ids": ["X8", "N35", "M17", "S12"],
+    "category": "wealth",
+    "notes": "Found in magical papyri — spells to compel wealth. The magician commands the gods to provide gold. These wealth spells were among the most popular."
+  },
+  {
+    "id": "w_sHtp_nTr",
+    "english": "To make a god content — ritual to gain divine favor",
+    "transliteration": "sHtp-nTr",
+    "pronunciation": "seh-hoh-tep net-chair",
+    "glyph_ids": ["S29", "R4", "R8"],
+    "category": "magic",
+    "notes": "The art of making gods pleased so they grant wishes. Offerings + correct spells = divine satisfaction = answered prayers. The core of Egyptian temple magic."
+  },
+  {
+    "id": "w_nTr_nbw",
+    "english": "God of Gold — divine gold",
+    "transliteration": "nTr-nbw",
+    "pronunciation": "net-chair neh-boo",
+    "glyph_ids": ["R8", "S12"],
+    "category": "wealth",
+    "notes": "Gold was literally divine flesh. Tutankhamun's death mask is 11kg of solid gold — the dead pharaoh's face becoming the face of a god."
+  },
+  {
+    "id": "w_pr_nbw",
+    "english": "House of Gold — royal tomb",
+    "transliteration": "pr-nbw",
+    "pronunciation": "pair neh-boo",
+    "glyph_ids": ["O1", "S12"],
+    "category": "wealth",
+    "notes": "The burial chamber filled with golden treasures. Tutankhamun's tomb contained over 5,000 gold artifacts. The pharaoh literally went to a house of gold."
+  },
+  {
+    "id": "w_xrp_HkAw",
+    "english": "Master of Magic — chief sorcerer",
+    "transliteration": "xrp-HkAw",
+    "pronunciation": "kherep heh-kah-oo",
+    "glyph_ids": ["Aa1", "D21", "Q3", "V28", "D28", "G43"],
+    "category": "magic",
+    "notes": "Title of the chief magician — the most powerful sorcerer in Egypt. Found in the Westcar Papyrus describing magicians who could part water and reanimate the dead."
+  },
+  {
+    "id": "w_mAA_nTr",
+    "english": "To see the god — divine vision / theophany",
+    "transliteration": "mAA-nTr",
+    "pronunciation": "mah-ah net-chair",
+    "glyph_ids": ["Aa11", "G1", "G1", "R8"],
+    "category": "magic",
+    "notes": "The ultimate goal of summoning — to behold the god face to face. Temple rituals culminated in the priest 'seeing the god' — opening the shrine to reveal the divine statue."
+  },
+
+  {
+    "id": "w_sDm",
+    "english": "To hear / To listen",
+    "transliteration": "sDm",
+    "pronunciation": "seh-jem",
+    "glyph_ids": ["S29", "D46", "G17"],
+    "category": "concepts",
+    "notes": "The foundation of Egyptian wisdom literature — 'listen, and you will learn'. Judges were called 'those who hear'."
+  },
+  {
+    "id": "w_rx",
+    "english": "To know / Knowledge",
+    "transliteration": "rx",
+    "pronunciation": "rekh",
+    "glyph_ids": ["D21", "Aa1"],
+    "category": "concepts",
+    "notes": "Sacred knowledge. The 'rekh' was one who possessed divine knowledge. The basis of priestly authority."
+  },
+  {
+    "id": "w_wbn",
+    "english": "To rise / To shine",
+    "transliteration": "wbn",
+    "pronunciation": "weh-ben",
+    "glyph_ids": ["G43", "D58", "N35"],
+    "category": "nature",
+    "notes": "Used for the rising of the sun and stars. 'Weben-Ra' — the rising of Ra — began every new day."
+  },
+  {
+    "id": "w_grH",
+    "english": "Night",
+    "transliteration": "grH",
+    "pronunciation": "gereh",
+    "glyph_ids": ["W11", "D21", "V28"],
+    "category": "nature",
+    "notes": "Night was when Ra journeyed through the Duat (underworld), battling Apophis each night to be reborn at dawn."
+  },
+  {
+    "id": "w_iAH",
+    "english": "Moon / Thoth",
+    "transliteration": "iAH",
+    "pronunciation": "ee-ah",
+    "glyph_ids": ["M17", "G1", "V28"],
+    "category": "nature",
+    "notes": "The moon god, closely associated with Thoth, god of wisdom and writing."
+  },
+  {
+    "id": "w_Hapi",
+    "english": "The Nile / Hapi (Nile god)",
+    "transliteration": "Hapi",
+    "pronunciation": "hah-pee",
+    "glyph_ids": ["V28", "G1", "Q3", "M17"],
+    "category": "gods",
+    "notes": "Hapi was the god of the annual flood — the source of all Egypt's agricultural wealth."
+  },
+  {
+    "id": "w_bAst",
+    "english": "Bastet — Cat goddess",
+    "transliteration": "bAst",
+    "pronunciation": "bah-stet",
+    "glyph_ids": ["D58", "G1", "S29", "X1"],
+    "category": "gods",
+    "notes": "Goddess of cats, home, fertility, and protection. Killing a cat, even accidentally, was punishable by death."
+  },
+  {
+    "id": "w_stx",
+    "english": "Seth — God of chaos",
+    "transliteration": "stx",
+    "pronunciation": "setekh",
+    "glyph_ids": ["S29", "X1", "Aa1"],
+    "category": "gods",
+    "notes": "God of storms, desert, and chaos. Murdered his brother Osiris. Both feared and worshipped — he protected Ra from Apophis."
+  },
+  {
+    "id": "w_Ast",
+    "english": "Isis — Goddess of magic",
+    "transliteration": "Ast",
+    "pronunciation": "ah-set",
+    "glyph_ids": ["G1", "S29", "X1"],
+    "category": "gods",
+    "notes": "The most powerful magician among the gods. She reassembled Osiris and learned Ra's secret name. Mother of Horus."
+  },
+  {
+    "id": "w_Hr",
+    "english": "Horus — The falcon god",
+    "transliteration": "Hr",
+    "pronunciation": "hor",
+    "glyph_ids": ["G5"],
+    "category": "gods",
+    "notes": "Son of Isis and Osiris. The living pharaoh was Horus incarnate. His eye became the most powerful protective symbol."
+  },
+  {
+    "id": "w_inpw",
+    "english": "Anubis — God of embalming",
+    "transliteration": "inpw",
+    "pronunciation": "ee-neh-poo",
+    "glyph_ids": ["M17", "N35", "Q3", "G43"],
+    "category": "gods",
+    "notes": "Jackal-headed god who guided the dead and weighed their hearts against the feather of truth."
+  },
+  {
+    "id": "w_DHwty",
+    "english": "Thoth — God of wisdom and writing",
+    "transliteration": "DHwty",
+    "pronunciation": "jeh-hoo-tee",
+    "glyph_ids": ["D46", "V28", "G43", "X1", "M17"],
+    "category": "gods",
+    "notes": "Ibis-headed god who invented writing and kept the records of the gods. Patron of scribes."
+  },
+  {
+    "id": "w_wADt",
+    "english": "Eye of Horus / Wadjet",
+    "transliteration": "wADt",
+    "pronunciation": "wah-jet",
+    "glyph_ids": ["G43", "G1", "I10", "X1"],
+    "category": "magic",
+    "notes": "The wedjat eye — the most powerful protective amulet in ancient Egypt. Represented healing, restoration, and divine protection."
+  },
+  {
+    "id": "w_sA",
+    "english": "Protection / Amulet",
+    "transliteration": "sA",
+    "pronunciation": "sah",
+    "glyph_ids": ["V17"],
+    "category": "magic",
+    "notes": "The sa symbol resembled a rolled-up shelter. Worn as an amulet and used in protective spells."
+  },
+  {
+    "id": "w_pt",
+    "english": "Sky / Heaven",
+    "transliteration": "pt",
+    "pronunciation": "pet",
+    "glyph_ids": ["N1"],
+    "category": "nature",
+    "notes": "The sky was the body of the goddess Nut, arching over the earth. The pharaoh's soul ascended to 'pt' — the sky."
+  },
+  {
+    "id": "w_tA",
+    "english": "Earth / Land",
+    "transliteration": "tA",
+    "pronunciation": "tah",
+    "glyph_ids": ["N16"],
+    "category": "nature",
+    "notes": "The earth was the body of the god Geb. 'nb tA' (lord of the land) was a fundamental royal title."
+  },
+  {
+    "id": "w_mw",
+    "english": "Water",
+    "transliteration": "mw",
+    "pronunciation": "moo",
+    "glyph_ids": ["N35", "G43"],
+    "category": "nature",
+    "notes": "The primordial waters of Nun existed before creation. All life emerged from water."
+  },
+  {
+    "id": "w_pr_anx",
+    "english": "House of Life — temple school",
+    "transliteration": "pr-anx",
+    "pronunciation": "pair ahnkh",
+    "glyph_ids": ["O1", "S34"],
+    "category": "places",
+    "notes": "The scriptoria attached to temples where scribes were trained, texts were copied, and magical knowledge was preserved."
+  },
+  {
+    "id": "w_ipwt_swt",
+    "english": "Karnak — the most select of places",
+    "transliteration": "ipt-swt",
+    "pronunciation": "ee-pet soot",
+    "glyph_ids": ["M17", "Q3", "X1", "S29", "G43", "X1"],
+    "category": "places",
+    "notes": "The great temple complex at Thebes — the largest religious building ever constructed. Built over 2,000 years."
+  },
+  {
+    "id": "w_wAst",
+    "english": "Thebes — the city of the scepter",
+    "transliteration": "wAst",
+    "pronunciation": "wahs-et",
+    "glyph_ids": ["G43", "G1", "S29", "X1"],
+    "category": "places",
+    "notes": "The southern capital of Egypt, home to the Valley of the Kings and the great temples of Karnak and Luxor."
+  },
+  {
+    "id": "w_Xrt_nTr",
+    "english": "Necropolis — beneath the god",
+    "transliteration": "Xrt-nTr",
+    "pronunciation": "kher-et net-chair",
+    "glyph_ids": ["Aa1", "D21", "X1", "R8"],
+    "category": "places",
+    "notes": "The city of the dead — always located on the west bank of the Nile where the sun set."
+  },
+  {
+    "id": "w_nHH",
+    "english": "Eternity (cyclical)",
+    "transliteration": "nHH",
+    "pronunciation": "neh-heh",
+    "glyph_ids": ["N35", "V28", "V28"],
+    "category": "concepts",
+    "notes": "One of two Egyptian words for eternity. nHH is cyclical time — the endless repetition of days, seasons, and lives."
+  },
+  {
+    "id": "w_Dt",
+    "english": "Eternity (linear)",
+    "transliteration": "Dt",
+    "pronunciation": "jet",
+    "glyph_ids": ["I10", "X1"],
+    "category": "concepts",
+    "notes": "The other eternity — unchanging, permanent, the eternal stillness after death. Together, nHH and Dt encompass all time."
+  },
+  {
+    "id": "w_Ax",
+    "english": "Spirit / Effective being",
+    "transliteration": "Ax",
+    "pronunciation": "ahkh",
+    "glyph_ids": ["G25"],
+    "category": "concepts",
+    "notes": "The highest state of the dead — a radiant, effective spirit that could act in both the world of the living and the dead."
+  },
+  {
+    "id": "w_Dd_mdw",
+    "english": "Words to be spoken — recitation",
+    "transliteration": "Dd-mdw",
+    "pronunciation": "jed meh-doo",
+    "glyph_ids": ["R11", "S43", "G43"],
+    "category": "religion",
+    "notes": "The standard introduction to ritual recitations. Found at the start of nearly every Egyptian religious text."
+  },
+  {
+    "id": "w_xpr",
+    "english": "To become / To transform",
+    "transliteration": "xpr",
+    "pronunciation": "kheper",
+    "glyph_ids": ["L1"],
+    "category": "concepts",
+    "notes": "The scarab beetle — symbol of transformation. Khepri was the god of the rising sun, eternally being reborn."
+  },
+  {
+    "id": "w_mrwt",
+    "english": "Love / Desire",
+    "transliteration": "mrwt",
+    "pronunciation": "meh-root",
+    "glyph_ids": ["U7", "D21", "G43", "X1"],
+    "category": "concepts",
+    "notes": "Found in love poetry: 'My love is on the other side of the river'. Egyptian love poems are among the oldest in the world."
+  },
+  {
+    "id": "w_Xnms",
+    "english": "Friend / Companion",
+    "transliteration": "Xnms",
+    "pronunciation": "khen-mes",
+    "glyph_ids": ["Aa1", "N35", "G17", "S29"],
+    "category": "daily_life",
+    "notes": "Friendship was highly valued. Tomb inscriptions often boast: 'I was a friend to the friendless.'"
+  },
+  {
+    "id": "w_sS",
+    "english": "Scribe",
+    "transliteration": "sS",
+    "pronunciation": "sesh",
+    "glyph_ids": ["M23"],
+    "category": "titles",
+    "notes": "The most prestigious profession. Only about 1% of Egyptians could read and write. Scribes were the administrators of civilization."
+  },
+  {
+    "id": "w_wab",
+    "english": "Pure / Priest",
+    "transliteration": "wab",
+    "pronunciation": "wahb",
+    "glyph_ids": ["G43", "G29", "D58"],
+    "category": "titles",
+    "notes": "The wab priest performed daily purification rituals. Priests shaved their entire bodies and wore only white linen."
+  },
+  {
+    "id": "w_Hmwt",
+    "english": "Craft / Skill / Art",
+    "transliteration": "Hmwt",
+    "pronunciation": "heh-moot",
+    "glyph_ids": ["V28", "G17", "G43", "X1"],
+    "category": "concepts",
+    "notes": "The Egyptians held craftsmen in high regard. The master architect Imhotep was later deified as a god of medicine and learning."
+  },
+  {
+    "id": "w_mn_nfr",
+    "english": "Memphis — enduring and beautiful",
+    "transliteration": "mn-nfr",
+    "pronunciation": "men neh-fair",
+    "glyph_ids": ["Y5", "F35"],
+    "category": "places",
+    "notes": "The original capital of unified Egypt. Its name means 'enduring and beautiful'. Home to the great temple of Ptah."
+  },
+  {
+    "id": "w_Abw",
+    "english": "Elephantine — ivory island",
+    "transliteration": "Abw",
+    "pronunciation": "ah-boo",
+    "glyph_ids": ["G1", "D58", "G43"],
+    "category": "places",
+    "notes": "Island at the first cataract — Egypt's southern frontier and the legendary source of the Nile flood."
+  },
+  {
+    "id": "w_dwAt",
+    "english": "Underworld / Duat",
+    "transliteration": "dwAt",
+    "pronunciation": "doo-aht",
+    "glyph_ids": ["N15"],
+    "category": "religion",
+    "notes": "The realm of the dead through which the sun traveled each night. Filled with gates, guardians, and dangers."
+  },
+  {
+    "id": "w_sxm",
+    "english": "Power / Authority",
+    "transliteration": "sxm",
+    "pronunciation": "seh-khem",
+    "glyph_ids": ["S42"],
+    "category": "concepts",
+    "notes": "Divine power and authority. The sekhem scepter was held by gods and kings as a symbol of their power."
+  },
+  {
+    "id": "w_wAs",
+    "english": "Dominion / Was-scepter",
+    "transliteration": "wAs",
+    "pronunciation": "wahs",
+    "glyph_ids": ["S40"],
+    "category": "concepts",
+    "notes": "The was-scepter with its animal head symbolized divine dominion. Carried by gods in nearly every Egyptian artwork."
+  },
+  {
+    "id": "w_apr",
+    "english": "Equipped / Furnished",
+    "transliteration": "apr",
+    "pronunciation": "ah-per",
+    "glyph_ids": ["G1", "Q3", "D21"],
+    "category": "tomb_inscriptions",
+    "notes": "Tombs were 'equipped' with everything needed for the afterlife — food, tools, servants, and magical texts."
+  },
+  {
+    "id": "w_imAx",
+    "english": "Revered / Honored one",
+    "transliteration": "imAx",
+    "pronunciation": "ee-mahkh",
+    "glyph_ids": ["M17", "G17", "G1", "Aa1"],
+    "category": "tomb_inscriptions",
+    "notes": "The highest honor for a non-royal Egyptian. 'imAx xr nTr aA' — revered before the great god."
+  },
+  {
+    "id": "w_stp_sA",
+    "english": "Protection — chosen protection",
+    "transliteration": "stp-sA",
+    "pronunciation": "setep sah",
+    "glyph_ids": ["S29", "X1", "Q3", "V17"],
+    "category": "magic",
+    "notes": "Royal protection spell. Part of Ramesses II's throne name. The pharaoh as the 'chosen of Ra's protection.'"
+  },
+  {
+    "id": "w_psDt",
+    "english": "The Ennead — the nine great gods",
+    "transliteration": "psDt",
+    "pronunciation": "peh-seh-jet",
+    "glyph_ids": ["Q3", "S29", "D46", "X1"],
+    "category": "religion",
+    "notes": "The nine primordial gods of Heliopolis: Atum, Shu, Tefnut, Geb, Nut, Osiris, Isis, Seth, and Nephthys."
+  },
+  {
+    "id": "w_wDAt",
+    "english": "Eye of Horus / Wholeness",
+    "transliteration": "wDAt",
+    "pronunciation": "oo-jaht",
+    "glyph_ids": ["D10"],
+    "category": "magic",
+    "notes": "The healed eye of Horus, torn out by Seth and restored by Thoth. Represents healing and wholeness. The fractions of the eye gave us mathematical notation."
+  },
+  {
+    "id": "w_Apd",
+    "english": "Bird / Waterfowl",
+    "transliteration": "Apd",
+    "pronunciation": "ah-ped",
+    "glyph_ids": ["G1", "Q3", "D46"],
+    "category": "nature",
+    "notes": "Egypt's marshlands teemed with birds. Fowling in the papyrus marshes was a favorite noble pastime."
+  },
+  {
+    "id": "w_miw",
+    "english": "Cat",
+    "transliteration": "miw",
+    "pronunciation": "mee-oo",
+    "glyph_ids": ["G17", "M17", "G43"],
+    "category": "nature",
+    "notes": "Cats were sacred to Bastet. Families mourned dead cats by shaving their eyebrows. Millions of cats were mummified."
+  },
+  {
+    "id": "w_mAi",
+    "english": "Lion",
+    "transliteration": "mAi",
+    "pronunciation": "mah-ee",
+    "glyph_ids": ["E22"],
+    "category": "nature",
+    "notes": "The pharaoh was often depicted as a lion trampling enemies. Sekhmet, the lion goddess, was the most feared deity."
+  },
+  {
+    "id": "w_msH",
+    "english": "Crocodile",
+    "transliteration": "msH",
+    "pronunciation": "meh-seh",
+    "glyph_ids": ["G17", "S29", "V28"],
+    "category": "nature",
+    "notes": "Sacred to the god Sobek. In Faiyum, crocodiles were adorned with gold and jewels and fed by priests."
+  },
+  {
+    "id": "w_wHm_anx",
+    "english": "Repeating life — reincarnation",
+    "transliteration": "wHm-anx",
+    "pronunciation": "weh-hem ahnkh",
+    "glyph_ids": ["G43", "V28", "G17", "S34"],
+    "category": "book_of_dead",
+    "notes": "The Egyptian concept of rebirth — not reincarnation in the Eastern sense, but eternal renewal like the daily rebirth of the sun."
+  },
+  {
+    "id": "w_hAb",
+    "english": "Festival / To send",
+    "transliteration": "hAb",
+    "pronunciation": "hahb",
+    "glyph_ids": ["V28", "G1", "D58"],
+    "category": "daily_life",
+    "notes": "Egypt had over 60 annual festivals. The Opet Festival at Karnak lasted 27 days — with free bread and beer for all."
+  },
+  {
+    "id": "w_Hnqt",
+    "english": "Beer",
+    "transliteration": "Hnqt",
+    "pronunciation": "hen-ket",
+    "glyph_ids": ["V28", "N35", "O34", "X1"],
+    "category": "daily_life",
+    "notes": "Beer was the national drink — consumed by everyone from pharaohs to laborers. Workers at Giza were paid in bread and beer."
+  },
+  {
+    "id": "w_t",
+    "english": "Bread",
+    "transliteration": "t",
+    "pronunciation": "teh",
+    "glyph_ids": ["X1"],
+    "category": "daily_life",
+    "notes": "The staff of life. 't Hnqt' (bread and beer) was the basic offering formula. Workers received 10 loaves per day."
+  },
+  {
+    "id": "w_Hm_nTr",
+    "english": "Servant of the god — priest",
+    "transliteration": "Hm-nTr",
+    "pronunciation": "hem net-chair",
+    "glyph_ids": ["V28", "G17", "R8"],
+    "category": "titles",
+    "notes": "The full title of a priest. They didn't 'worship' — they 'served' the gods by performing daily rituals of care."
+  },
+  {
+    "id": "w_sA_ra",
+    "english": "Son of Ra",
+    "transliteration": "sA-ra",
+    "pronunciation": "sah raa",
+    "glyph_ids": ["G39", "N5"],
+    "category": "royal_titles",
+    "notes": "One of the five great names of the pharaoh. Every king was literally considered the son of the sun god."
+  },
+  {
+    "id": "w_nsw_bit",
+    "english": "King of Upper and Lower Egypt",
+    "transliteration": "nsw-bit",
+    "pronunciation": "neh-soo beet",
+    "glyph_ids": ["M23", "L2"],
+    "category": "royal_titles",
+    "notes": "The dual kingship title, symbolizing rule over both halves of Egypt — the sedge plant (south) and the bee (north)."
+  },
+  {
+    "id": "w_nb_tAwy",
+    "english": "Lord of the Two Lands",
+    "transliteration": "nb-tAwy",
+    "pronunciation": "neb tah-wee",
+    "glyph_ids": ["V30", "N16", "N16"],
+    "category": "royal_titles",
+    "notes": "Another fundamental pharaonic title. The Two Lands were Upper and Lower Egypt, unified by the first pharaoh."
+  },
+  {
+    "id": "w_HqA",
+    "english": "Ruler / To rule",
+    "transliteration": "HqA",
+    "pronunciation": "heh-kah",
+    "glyph_ids": ["S38"],
+    "category": "royal_titles",
+    "notes": "The heqa scepter — a shepherd's crook symbolizing the pharaoh as shepherd of his people."
+  },
+  {
+    "id": "w_nxt",
+    "english": "Strong / Victorious",
+    "transliteration": "nxt",
+    "pronunciation": "nakht",
+    "glyph_ids": ["D40"],
+    "category": "concepts",
+    "notes": "A common element in royal names: Nakht-Amun ('strong is Amun'). The pharaoh was always depicted as strong."
+  },
+  {
+    "id": "w_smA_tAwy",
+    "english": "Unification of the Two Lands",
+    "transliteration": "smA-tAwy",
+    "pronunciation": "seh-mah tah-wee",
+    "glyph_ids": ["F36", "N16", "N16"],
+    "category": "concepts",
+    "notes": "The tying of lotus and papyrus around the sema sign — depicted on every royal throne, symbolizing eternal unity."
+  },
+  {
+    "id": "w_HH",
+    "english": "Million / Infinity",
+    "transliteration": "HH",
+    "pronunciation": "heh",
+    "glyph_ids": ["C11"],
+    "category": "concepts",
+    "notes": "The god Heh kneeling with palm ribs — symbol of millions of years. 'HH n rnpwt' — millions of years."
+  },
+  {
+    "id": "w_sHtp_sxmt",
+    "english": "Appeasing Sekhmet — plague protection",
+    "transliteration": "sHtp-sxmt",
+    "pronunciation": "seh-hoh-tep sekh-met",
+    "glyph_ids": ["S29", "R4", "S42", "X1"],
+    "category": "magic",
+    "notes": "Sekhmet sent plagues. These spells appeased her wrath. Priests of Sekhmet were the earliest doctors."
+  },
+  {
+    "id": "w_aApp",
+    "english": "Apophis — the chaos serpent",
+    "transliteration": "aApp",
+    "pronunciation": "ah-ahp-ep",
+    "glyph_ids": ["D36", "G1", "Q3", "Q3"],
+    "category": "gods",
+    "notes": "The great serpent of chaos who tried to devour the sun each night. Ra's eternal enemy in the underworld."
+  },
+  {
+    "id": "w_pr_m_hrw",
+    "english": "Going forth by day — Book of the Dead",
+    "transliteration": "pr-m-hrw",
+    "pronunciation": "pair em heh-roo",
+    "glyph_ids": ["O1", "G17", "N5"],
+    "category": "book_of_dead",
+    "notes": "The actual Egyptian name for the 'Book of the Dead'. It was a guide for the soul to emerge into the light of day."
+  },
+  {
+    "id": "w_wAb_tA",
+    "english": "Pure land — sacred ground",
+    "transliteration": "wAb-tA",
+    "pronunciation": "wahb tah",
+    "glyph_ids": ["G43", "G29", "D58", "N16"],
+    "category": "religion",
+    "notes": "Temples stood on purified ground. Every temple was a model of the primordial mound that emerged from chaos."
+  },
+  {
+    "id": "w_tp_rd",
+    "english": "Instruction / Protocol",
+    "transliteration": "tp-rd",
+    "pronunciation": "tep red",
+    "glyph_ids": ["D1", "D21", "I10"],
+    "category": "daily_life",
+    "notes": "Ritual instructions and administrative protocols. Egypt ran on paperwork — the first bureaucracy in history."
+  },
+  {
+    "id": "w_iri_n",
+    "english": "Made by — artist's signature",
+    "transliteration": "iri-n",
+    "pronunciation": "ee-ree en",
+    "glyph_ids": ["D4", "D21", "M17", "N35"],
+    "category": "daily_life",
+    "notes": "Craftsmen sometimes signed their work. Found on pottery, statues, and even inside the pyramids — ancient graffiti."
+  },
+  {
+    "id": "w_nb_ir_xt",
+    "english": "Lord of ritual — master of ceremonies",
+    "transliteration": "nb-ir-xt",
+    "pronunciation": "neb eer khet",
+    "glyph_ids": ["V30", "D4", "Aa1", "X1"],
+    "category": "titles",
+    "notes": "A priestly title for those who conducted the great temple ceremonies. They knew every gesture, word, and offering."
+  },
+  {
+    "id": "w_Sad",
+    "english": "To cut / To dig",
+    "transliteration": "Sad",
+    "pronunciation": "shahd",
+    "glyph_ids": ["N37", "G1", "I10"],
+    "category": "actions",
+    "notes": "Used for canal digging, quarrying stone, and cutting hieroglyphs. Egypt's monuments were carved with copper and stone tools."
+  },
+  {
+    "id": "w_sSm",
+    "english": "To guide / To lead",
+    "transliteration": "sSm",
+    "pronunciation": "seh-shem",
+    "glyph_ids": ["S29", "N37", "G17"],
+    "category": "concepts",
+    "notes": "The gods 'guided' the pharaoh, and the pharaoh 'guided' his people. Leadership was a sacred duty."
+  }
+]

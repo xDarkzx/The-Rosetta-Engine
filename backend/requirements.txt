@@ -1,0 +1,11 @@
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+pydantic>=2.10
+httpx==0.28.1
+python-multipart==0.0.20
+aiofiles>=24.1.0
+soundfile>=0.13.0
+TTS==0.22.0
+transformers>=4.40,<4.46
+# PyTorch CUDA — install separately:
+# pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu128
